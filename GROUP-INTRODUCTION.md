@@ -1,5 +1,5 @@
 # # GROUP INTRODUCTION
-## PROF.SRIDHAR IYER
+## MENTOR:PROF.SRIDHAR IYER
 |SI.NO|NAME|BRANCH|HOBBIES|ADDRESS|E-MAIL|PHOTO|
 |-----|----|------|-------|-------|------|-----|
 |1|LAXMI GANGAL|E&C|PLAYING CHESS,TRAVELLING|HANCHINAL TQ//SAVADATTI DIST//BELGAUM|laxmigangal2003@gmail.com|![laxmii](https://user-images.githubusercontent.com/105476492/168629119-d1824bb2-f9f9-41b1-8d32-f11488c3cead.jpeg)|
